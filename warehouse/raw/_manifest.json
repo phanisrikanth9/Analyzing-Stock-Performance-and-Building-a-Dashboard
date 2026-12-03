@@ -1,57 +1,65 @@
 {
-  "ingested_at": "2026-12-02T17:43:56+00:00",
-  "as_of": "2026-12-02",
+  "ingested_at": "2026-12-03T21:42:57+00:00",
+  "as_of": "2026-12-03",
   "source": "yahoo",
   "prices": [
     {
       "ticker": "TSLA",
-      "mode": "incremental",
-      "rows_before": 1254,
+      "mode": "reload",
+      "rows_before": 1255,
       "rows_after": 1255,
-      "new_rows": 2,
-      "last_date": "2026-12-02",
+      "new_rows": 1255,
+      "last_date": "2026-12-03",
       "error": null,
-      "notes": []
+      "notes": [
+        "history changed upstream (split or dividend); reloaded"
+      ]
     },
     {
       "ticker": "AMZN",
       "mode": "incremental",
-      "rows_before": 1254,
+      "rows_before": 1255,
       "rows_after": 1255,
-      "new_rows": 2,
-      "last_date": "2026-12-02",
+      "new_rows": 1,
+      "last_date": "2026-12-03",
       "error": null,
       "notes": []
     },
     {
       "ticker": "AMD",
-      "mode": "incremental",
-      "rows_before": 1254,
+      "mode": "reload",
+      "rows_before": 1255,
       "rows_after": 1255,
-      "new_rows": 2,
-      "last_date": "2026-12-02",
+      "new_rows": 1255,
+      "last_date": "2026-12-03",
       "error": null,
-      "notes": []
+      "notes": [
+        "history changed upstream (split or dividend); reloaded"
+      ]
     },
     {
       "ticker": "GME",
-      "mode": "incremental",
-      "rows_before": 1254,
+      "mode": "reload",
+      "rows_before": 1255,
       "rows_after": 1255,
-      "new_rows": 2,
-      "last_date": "2026-12-02",
+      "new_rows": 1255,
+      "last_date": "2026-12-03",
       "error": null,
-      "notes": []
+      "notes": [
+        "history changed upstream (split or dividend); reloaded"
+      ]
     },
     {
       "ticker": "SPY",
-      "mode": "incremental",
-      "rows_before": 1254,
+      "mode": "reload",
+      "rows_before": 1255,
       "rows_after": 1255,
-      "new_rows": 2,
-      "last_date": "2026-12-02",
+      "new_rows": 1255,
+      "last_date": "2026-12-03",
       "error": null,
-      "notes": []
+      "notes": [
+        "history changed upstream (split or dividend); reloaded"
+      ]
     }
   ],
   "revenue_rows": 23

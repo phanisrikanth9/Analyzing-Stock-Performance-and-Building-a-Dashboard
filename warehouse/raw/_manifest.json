@@ -1,65 +1,57 @@
 {
-  "ingested_at": "2026-12-03T21:42:57+00:00",
-  "as_of": "2026-12-03",
+  "ingested_at": "2026-12-04T11:11:29+00:00",
+  "as_of": "2026-12-04",
   "source": "yahoo",
   "prices": [
     {
       "ticker": "TSLA",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1255,
-      "rows_after": 1255,
-      "new_rows": 1255,
+      "rows_after": 1254,
+      "new_rows": 0,
       "last_date": "2026-12-03",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     },
     {
       "ticker": "AMZN",
       "mode": "incremental",
       "rows_before": 1255,
-      "rows_after": 1255,
-      "new_rows": 1,
+      "rows_after": 1254,
+      "new_rows": 0,
       "last_date": "2026-12-03",
       "error": null,
       "notes": []
     },
     {
       "ticker": "AMD",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1255,
-      "rows_after": 1255,
-      "new_rows": 1255,
+      "rows_after": 1254,
+      "new_rows": 0,
       "last_date": "2026-12-03",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     },
     {
       "ticker": "GME",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1255,
-      "rows_after": 1255,
-      "new_rows": 1255,
+      "rows_after": 1254,
+      "new_rows": 0,
       "last_date": "2026-12-03",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     },
     {
       "ticker": "SPY",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1255,
-      "rows_after": 1255,
-      "new_rows": 1255,
+      "rows_after": 1254,
+      "new_rows": 0,
       "last_date": "2026-12-03",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     }
   ],
   "revenue_rows": 23

@@ -1,68 +1,58 @@
 {
-  "ingested_at": "2026-12-17T02:41:03+00:00",
-  "as_of": "2026-12-17",
+  "ingested_at": "2026-12-18T01:39:42+00:00",
+  "as_of": "2026-12-18",
   "source": "yahoo",
   "prices": [
     {
       "ticker": "TSLA",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1254,
-      "rows_after": 1254,
-      "new_rows": 1254,
+      "rows_after": 1253,
+      "new_rows": 0,
       "last_date": "2026-12-16",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     },
     {
       "ticker": "AMZN",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1254,
-      "rows_after": 1254,
-      "new_rows": 1254,
+      "rows_after": 1253,
+      "new_rows": 0,
       "last_date": "2026-12-16",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     },
     {
       "ticker": "AMD",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1254,
-      "rows_after": 1254,
-      "new_rows": 1254,
+      "rows_after": 1253,
+      "new_rows": 0,
       "last_date": "2026-12-16",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     },
     {
       "ticker": "GME",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1254,
-      "rows_after": 1254,
-      "new_rows": 1254,
+      "rows_after": 1253,
+      "new_rows": 0,
       "last_date": "2026-12-16",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     },
     {
       "ticker": "SPY",
-      "mode": "reload",
+      "mode": "incremental",
       "rows_before": 1254,
-      "rows_after": 1254,
-      "new_rows": 1254,
+      "rows_after": 1253,
+      "new_rows": 0,
       "last_date": "2026-12-16",
       "error": null,
-      "notes": [
-        "history changed upstream (split or dividend); reloaded"
-      ]
+      "notes": []
     }
   ],
-  "revenue_rows": 23
+  "revenue_rows": 25
 }

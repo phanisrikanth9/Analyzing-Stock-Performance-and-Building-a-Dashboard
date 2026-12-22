@@ -1,57 +1,59 @@
 {
-  "ingested_at": "2026-12-19T01:31:11+00:00",
-  "as_of": "2026-12-19",
+  "ingested_at": "2026-12-22T03:27:39+00:00",
+  "as_of": "2026-12-22",
   "source": "yahoo",
   "prices": [
     {
       "ticker": "TSLA",
       "mode": "incremental",
-      "rows_before": 1253,
+      "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
-      "last_date": "2026-12-17",
+      "new_rows": 2,
+      "last_date": "2026-12-21",
       "error": null,
       "notes": []
     },
     {
       "ticker": "AMZN",
       "mode": "incremental",
-      "rows_before": 1253,
+      "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
-      "last_date": "2026-12-17",
+      "new_rows": 2,
+      "last_date": "2026-12-21",
       "error": null,
       "notes": []
     },
     {
       "ticker": "AMD",
       "mode": "incremental",
-      "rows_before": 1253,
+      "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
-      "last_date": "2026-12-17",
+      "new_rows": 2,
+      "last_date": "2026-12-21",
       "error": null,
       "notes": []
     },
     {
       "ticker": "GME",
       "mode": "incremental",
-      "rows_before": 1253,
+      "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
-      "last_date": "2026-12-17",
+      "new_rows": 2,
+      "last_date": "2026-12-21",
       "error": null,
       "notes": []
     },
     {
       "ticker": "SPY",
-      "mode": "incremental",
-      "rows_before": 1253,
+      "mode": "reload",
+      "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
-      "last_date": "2026-12-17",
+      "new_rows": 1254,
+      "last_date": "2026-12-21",
       "error": null,
-      "notes": []
+      "notes": [
+        "history changed upstream (split or dividend); reloaded"
+      ]
     }
   ],
   "revenue_rows": 25

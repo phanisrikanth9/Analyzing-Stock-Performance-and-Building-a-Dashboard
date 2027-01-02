@@ -1,54 +1,54 @@
 {
-  "ingested_at": "2027-01-01T03:01:19+00:00",
-  "as_of": "2027-01-01",
+  "ingested_at": "2027-01-02T02:49:52+00:00",
+  "as_of": "2027-01-02",
   "source": "yahoo",
   "prices": [
     {
       "ticker": "TSLA",
-      "mode": "incremental",
+      "mode": "unchanged",
       "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
+      "new_rows": 0,
       "last_date": "2026-12-31",
       "error": null,
       "notes": []
     },
     {
       "ticker": "AMZN",
-      "mode": "incremental",
+      "mode": "unchanged",
       "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
+      "new_rows": 0,
       "last_date": "2026-12-31",
       "error": null,
       "notes": []
     },
     {
       "ticker": "AMD",
-      "mode": "incremental",
+      "mode": "unchanged",
       "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
+      "new_rows": 0,
       "last_date": "2026-12-31",
       "error": null,
       "notes": []
     },
     {
       "ticker": "GME",
-      "mode": "incremental",
+      "mode": "unchanged",
       "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
+      "new_rows": 0,
       "last_date": "2026-12-31",
       "error": null,
       "notes": []
     },
     {
       "ticker": "SPY",
-      "mode": "incremental",
+      "mode": "unchanged",
       "rows_before": 1254,
       "rows_after": 1254,
-      "new_rows": 1,
+      "new_rows": 0,
       "last_date": "2026-12-31",
       "error": null,
       "notes": []
